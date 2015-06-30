@@ -30,11 +30,11 @@ Model Training and Assessment
 		* Area under the Receiver Operator Characteristic (ROC)
 			* True Positive Rate (Sensitivity) vs. False Positive Rate (Fall-out)
 		* Provides a metric of model performance regardless of threshold used in classification
-	* Activity Monitoring Characteristic (AMOC)
+	* [Activity Monitoring Characteristic (AMOC)](http://miningthedetails.com/blog/r/AMOC/)
 		* Similar to AUC/ROC, but used for activity monitoring/event detection models
 			* Uses a scoring function for the True Positive Rate based on time
 			* Uses false alarm rate in place of False Positive 
-	* Model Sensitivity Analysis
+	* [Model Sensitivity Analysis](http://miningthedetails.com/blog/r/SensitivityAnalysis/)
 		* Test all value of a single feature while keeping all other feature values
 			stable (at a set quantile value, at the median, etc.)
 		* Provides a visualization of how the model reacts when each feature is altered
