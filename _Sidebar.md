@@ -7,3 +7,5 @@
 [Model Training and Assessment](https://github.com/ctufts/Cheat_Sheets/wiki/Model-Training-and-Assessment)
 
 [Trees, Forests, Bagging, and Boosting](https://github.com/ctufts/Cheat_Sheets/wiki/Trees,-Forests,-Bagging,-and-Boosting)
+
+[References](https://github.com/ctufts/Cheat_Sheets/wiki/Citations)
