@@ -14,7 +14,7 @@ Basic Statistics Terms
 	* Distance from the mean
 * Standard Deviation
 	* Square root of the variance
-	* Same dimension as the data
+	* Same units as the data
 * Mean
 	* Average/Expected Value
 * Covariance
