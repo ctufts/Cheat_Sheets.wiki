@@ -38,7 +38,7 @@ Classification Model Pros and Cons (Generalized)
 				a collection of stumps (1 level) which can be viewed as an additive model
 			* Can easily handle qualitative (categorical) features
 		* Cons
-			* Unlike boosting and random forests, can overfit if number of trees is too large
+			* Unlike bagging and random forests, can overfit if number of trees is too large
 * Random Forest
 	* Pros
 		* Decorrelates trees (relative to boosted trees)
