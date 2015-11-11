@@ -47,7 +47,7 @@ Basic Statistics Terms
 			where the sample size is small and the standard deviation is unknown
 		* t-score: t = [ x - μ ] / [ s / sqrt( n ) ]
 			* indicator of the probability which represents the likelihood of finding
-				a sample mean less than ore equal to the calculated sample mean given 
+				a sample mean less than or equal to the calculated sample mean given 
 				a random sample size of n
 		* degrees of freedom: n-1
 	* Bernoulli
