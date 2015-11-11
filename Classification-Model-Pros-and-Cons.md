@@ -41,7 +41,7 @@ Classification Model Pros and Cons (Generalized)
 			* Unlike bagging and random forests, can overfit if number of trees is too large
 * Random Forest
 	* Pros
-		* Decorrelates trees (relative to boosted trees)
+		* Decorrelates trees (relative to bagged trees)
 			* important when dealing with mulitple features which may be correlated
 		* reduced variance (relative to regular trees)
 	* Cons
