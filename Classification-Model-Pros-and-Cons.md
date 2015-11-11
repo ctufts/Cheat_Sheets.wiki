@@ -33,7 +33,7 @@ Classification Model Pros and Cons (Generalized)
 	* Boosted Trees : Similar to bagging, but learns sequentially and builds off
 		previous trees
 		* Pros
-			* Somewhat more interpretable than boosted trees/random forest
+			* Somewhat more interpretable than bagged trees/random forest
 				as the user can define the size of each tree resulting in 
 				a collection of stumps (1 level) which can be viewed as an additive model
 			* Can easily handle qualitative (categorical) features
